@@ -32,6 +32,22 @@
   display: grid;
 }
 
+.tag {
+  display: inline-block;
+  background-color: var(--brand-color-dark);
+  border-radius: 4px;
+
+  padding: 0.25rem 0.5rem;
+
+  text-transform: uppercase;
+
+  font-weight: 500;
+  font-size: var(--fs-sm);
+  line-height: 12px;
+  letter-spacing: 4%;
+  color: var(--text-color-primary);
+}
+
 @media (width >= 80em) {
   .container {
     --max-width: 80rem;

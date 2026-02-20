@@ -12,7 +12,7 @@
   --text-color-primary: #f1f5ff;
   --text-color-secondary: #cbd5e1;
 
-  --ff-sans: ?;
+  --ff-base: "Archivo", sans-serif;
 
   --fs-sm: 0.625rem;
   --fs-md: 0.875rem;
@@ -30,9 +30,22 @@
 }
 
 html {
-  font-family: var(--ff-sans);
-  font-size: var(--fs-base);
+  font: var(--fw-extrabold) var(--fs-base)/1.4 var(--ff-base);
+}
+
+h1 {
+  font-size: var(--fs-xl);
+  line-height: 1.35;
+}
+
+h3 {
+  font-size: var(--fs-md);
+}
+
+p {
   font-weight: var(--fw-base);
+  font-size: var(--fs-md);
+  line-height: 1.6;
 }
 
 @media (width >= 80em) {
