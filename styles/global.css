@@ -13,6 +13,7 @@
   --text-color-secondary: #cbd5e1;
 
   --ff-base: "Archivo", sans-serif;
+  --ff-black: "Archivo Black", sans-serif;
 
   --fs-sm: 0.625rem;
   --fs-md: 0.875rem;
@@ -31,11 +32,13 @@
 
 html {
   font: var(--fw-extrabold) var(--fs-base)/1.4 var(--ff-base);
+  background-color: var(--bg-color);
 }
 
 h1 {
   font-size: var(--fs-xl);
   line-height: 1.35;
+  color: var(--brand-color-light);
 }
 
 h3 {
@@ -46,6 +49,16 @@ p {
   font-weight: var(--fw-base);
   font-size: var(--fs-md);
   line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-md);
+  line-height: 1.45;
+  color: var(--text-color-secondary);
 }
 
 @media (width >= 80em) {

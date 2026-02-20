@@ -1,0 +1,25 @@
+header {
+  width: 100%;
+
+  & div {
+    justify-content: space-between;
+    & a {
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+  }
+
+  & h1 {
+    text-transform: uppercase;
+    font: 400 0.9375rem/0.15 var(--ff-black);
+  }
+
+  & nav {
+    padding: 0.875rem 1rem;
+
+    width: 80rem;
+    gap: 2rem;
+
+    border-block: 1px solid var(--stroke-color);
+  }
+}
