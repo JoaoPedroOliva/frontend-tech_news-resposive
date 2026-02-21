@@ -38,11 +38,13 @@ html {
 h1 {
   font-size: var(--fs-xl);
   line-height: 1.35;
-  color: var(--brand-color-light);
+  color: var(--text-color-primary);
 }
 
 h3 {
   font-size: var(--fs-md);
+  color: var(--text-color-primary);
+  line-height: 1.4;
 }
 
 p {
