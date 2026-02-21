@@ -1,7 +1,6 @@
 #most-read {
-  border-block: 1px solid var(--stroke-color);
-
   & header {
+    border-top: 1px solid var(--stroke-color);
     width: 100%;
     padding-top: 0.75rem;
     justify-content: space-between;
