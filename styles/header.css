@@ -19,9 +19,8 @@
   & nav {
     padding: 0.875rem 1rem;
 
-    width: 100%;
+    width: 80rem;
     gap: 2rem;
-    overflow-x: auto;
 
     border-block: 1px solid var(--stroke-color);
   }

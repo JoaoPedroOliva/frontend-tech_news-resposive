@@ -34,7 +34,7 @@ html {
   font: var(--fw-extrabold) var(--fs-base)/1.4 var(--ff-base);
   background-color: var(--bg-color);
   color: var(--text-color-primary);
-  /* overflow-x: hidden; */
+  overflow-x: hidden;
 }
 
 h1 {
