@@ -5,11 +5,11 @@
 }
 
 .px-base {
-  padding-block: var(--px-base);
+  padding-inline: var(--px-base);
 }
 
 .py-base {
-  padding-inline: var(--py-base);
+  padding-block: var(--py-base);
 }
 
 .desktop-only {
@@ -22,6 +22,10 @@
 
 .gap-2 {
   gap: 2rem;
+}
+
+.gap-0\.5 {
+  gap: 0.5rem;
 }
 
 .items-center {

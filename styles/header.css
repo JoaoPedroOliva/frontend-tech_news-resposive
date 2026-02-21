@@ -3,7 +3,8 @@ header {
 
   & div {
     justify-content: space-between;
-    & a {
+
+    & a img {
       width: 1.25rem;
       height: 1.25rem;
     }
@@ -21,5 +22,35 @@ header {
     gap: 2rem;
 
     border-block: 1px solid var(--stroke-color);
+  }
+}
+
+@media (width >= 80em) {
+  header {
+    --px-base: 2rem;
+    --py-base: 1.25rem;
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+
+    & div {
+      padding: 2rem 2rem;
+
+      & span {
+        color: var(--text-color-primary);
+        font-weight: var(--fw-bold);
+        font-size: var(--fs-base);
+        line-height: 1.4;
+      }
+    }
+
+    & h1 {
+      font: 400 1.5rem/0.24 var(--ff-black);
+    }
+
+    & nav {
+      padding: 0.875rem 2rem;
+      justify-content: space-between;
+    }
   }
 }
