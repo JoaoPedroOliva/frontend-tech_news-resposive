@@ -1,0 +1,26 @@
+#most-read {
+  border-block: 1px solid var(--stroke-color);
+
+  & header {
+    width: 100%;
+    padding-top: 0.75rem;
+    justify-content: space-between;
+  }
+  & span {
+    font: var(--fw-semibold) var(--fs-md)/1.45 var(--ff-base);
+    color: var(--text-color-secondary);
+  }
+
+  & .icon-arrow {
+    width: 1rem;
+    height: 1rem;
+    background: url(../assets/icons/ArrowRight.svg) no-repeat center / contain;
+  }
+
+  & a:hover .icon-arrow {
+    width: 1rem;
+    height: 1rem;
+    background: url(../assets/icons/ArrowRight-hover.svg) no-repeat center /
+      contain;
+  }
+}

@@ -20,6 +20,10 @@
   display: flex;
 }
 
+.gap-0\.25 {
+  gap: 0.25rem;
+}
+
 .gap-1 {
   gap: 1rem;
 }
@@ -38,6 +42,11 @@
 
 .even-columns {
   display: grid;
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr;
 }
 
 .tag {
