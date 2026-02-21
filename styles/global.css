@@ -33,7 +33,7 @@
 html {
   font: var(--fw-extrabold) var(--fs-base)/1.4 var(--ff-base);
   background-color: var(--bg-color);
-
+  color: var(--text-color-primary);
   overflow-x: hidden;
 }
 
@@ -41,6 +41,10 @@ h1 {
   font-size: var(--fs-xl);
   line-height: 1.35;
   color: var(--text-color-primary);
+}
+
+h2 {
+  font: var(--fw-extrabold) var(--fs-base)/1.4 var(--ff-base);
 }
 
 h3 {
